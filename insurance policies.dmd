@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Ubezpieczenia_23_11" id="A049DD12-B2FB-A422-20DB-5B7E03CDF99F" version="3.5">
+<createdBy>robert</createdBy>
+<createdTime>2026-10-25 09:34:57 UTC</createdTime>
+<ownerDesignName>ubezpieczenie</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>A049DD12-B2FB-A422-20DB-5B7E03CDF99F</designId>
+</OSDM_Design>
